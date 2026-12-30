@@ -1,0 +1,13 @@
+{
+  "name": "edge-office-viewer",
+  "description": "Office 预览器本地回归测试和打包工具",
+  "version": "1.2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "pack:edge": "powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ./package.ps1"
+  },
+  "devDependencies": { "playwright": "1.62.1" },
+  "engines": { "node": ">=22" }
+}
